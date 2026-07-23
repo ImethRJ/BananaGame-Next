@@ -1,36 +1,112 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍌 Banana Game (Next.js)
 
-## Getting Started
+An interactive, visual, banana-themed math puzzle game built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
 
-First, run the development server:
+![Banana Game](/public/welcome_banana.png)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## ✨ Features
+
+- **🎮 Multiple Game Modes**:
+  - **🏆 Classic Mode**: Timed arcade challenge with lives and difficulty settings.
+  - **⚡ Survival Mode**: Time-attack mode where correct answers add bonus seconds and incorrect answers deduct time.
+  - **🧘 Zen Practice Mode**: Unlimited time, no stress — perfect for relaxed practice.
+  - **🕹️ Mini-Game**: Interactive side game for quick fun!
+
+- **🎯 Variable Difficulty Settings**:
+  - **Easy**: For beginners and casual play.
+  - **Medium**: Balanced challenge.
+  - **Hard**: Test your quick math reflexes.
+  - **Insane**: Extreme pressure with fast countdowns and 1 life.
+
+- **📊 Leaderboard & Analytics Dashboard**:
+  - Track high scores, total games played, accuracy rates, and level progress.
+  - Local persistence for player name and performance statistics.
+
+- **🎨 Modern UI & Sound Effects**:
+  - Sleek glassmorphism dark/light design system built with Tailwind CSS.
+  - Audio sound effects for interactions, correct/wrong answers, and game events.
+  - Dynamic confetti particle effects powered by `canvas-confetti`.
+
+---
+
+## 🚀 Tech Stack
+
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
+- **UI Library**: [React 19](https://react.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Effects**: [Canvas Confetti](https://www.npmjs.com/package/canvas-confetti)
+
+---
+
+## 🛠️ Getting Started
+
+### Prerequisites
+
+- **Node.js**: `v18.x` or higher
+- **npm** / **yarn** / **pnpm** / **bun**
+
+### Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/ImethRJ/BananaGame-Next.git
+   cd BananaGame-Next
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Open in browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000) to start playing!
+
+---
+
+## 📁 Project Structure
+
+```text
+BananaGame-Next/
+├── public/                # Static assets & splash images
+├── src/
+│   ├── app/
+│   │   ├── api/quiz/      # API endpoint for math quiz puzzles
+│   │   ├── globals.css    # Global styles & Tailwind CSS setup
+│   │   ├── layout.tsx     # Root layout with providers
+│   │   └── page.tsx       # Main game container page
+│   ├── components/
+│   │   ├── GameBoard.tsx      # Core math puzzle board & answer input
+│   │   ├── Leaderboard.tsx    # High scores & player ranking table
+│   │   ├── MiniGame.tsx       # Bonus offline mini-game
+│   │   └── StatsDashboard.tsx # Player stats & game performance
+│   ├── context/
+│   │   └── GameContext.tsx    # Global game state & local storage hook
+│   └── utils/
+│       └── audio.ts           # Web Audio synthesizer & sound player
+├── package.json           # Dependencies & scripts
+└── README.md              # Project documentation
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📜 Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` – Starts the local development server on `http://localhost:3000`.
+- `npm run build` – Builds the production-ready application bundle.
+- `npm run start` – Runs the built production app.
+- `npm run lint` – Runs ESLint code quality checks.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📄 License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Distributed under the MIT License.
